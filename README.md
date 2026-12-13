@@ -19,7 +19,7 @@
 ## 👋 About Me
 
 - 💼 **Data Engineer @ LTM (LTIMindtree)** — Building Medallion Lakehouse pipelines with PySpark, Delta Lake & Unity Catalog.
-- 🧠 **Previously:** Data Engineering Apprentice @ **LTM** *(Jul – Nov 2026)* · DMS Intern @ **Eazy ERP Technologies** *(Feb – Jul 2026)*
+- 🧠 **Previously:** Data Engineering Apprentice @ **LTM** · DMS Intern @ **Eazy ERP Technologies**
 - 🎓 **Education:** B.Tech in Computer Engineering, **RAIT Navi Mumbai** *(2026 · CGPA: **8.23** · Final Sem SGPA: **10.0**)*
 - 🏆 **Highlight:** **Google Agentic AI Day Finalist** *(Top 50 / 1,200+ teams)* · Mumbai, India
 
